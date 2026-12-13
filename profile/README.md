@@ -25,20 +25,20 @@ migrating to this organization gradually.
 
 ## Open source
 
-Developer tools and templates, currently under
-[@auricvex](https://github.com/auricvex) while they migrate:
+Developer tools and templates, under
+[@auricvex](https://github.com/auricvex) :
 
 - [spectro](https://github.com/auricvex/spectro),
   [spectro-js](https://github.com/auricvex/spectro-js),
   [spectro-kotlin](https://github.com/auricvex/spectro-kotlin) — modular
   observability helpers over OTLP for Rust, TypeScript, and Kotlin/Android.
 - Templates for
-  [Rust hexagonal services](https://github.com/auricvex/rust-hexagonal-template),
-  [Rust libraries](https://github.com/auricvex/rust-library-template),
-  [SvelteKit](https://github.com/auricvex/sveltekit-template),
-  [TypeScript libraries](https://github.com/auricvex/typescript-library-template),
-  [Jetpack Compose](https://github.com/auricvex/android-jetpack-compose-template),
-  and [Android + Rust UniFFI](https://github.com/auricvex/android-uniffi-template).
+  [Rust hexagonal services](https://github.com/auricvex-labs/rust-hexagonal-template),
+  [Rust libraries](https://github.com/auricvex-labs/rust-library-template),
+  [SvelteKit](https://github.com/auricvex-labs/sveltekit-template),
+  [TypeScript libraries](https://github.com/auricvex-labs/typescript-library-template),
+  [Jetpack Compose](https://github.com/auricvex-labs/android-jetpack-compose-template),
+  and [Android + Rust UniFFI](https://github.com/auricvex-labs/android-uniffi-template).
 
 ## How we build
 
