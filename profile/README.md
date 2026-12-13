@@ -25,8 +25,8 @@ migrating to this organization gradually.
 
 ## Open source
 
-Developer tools and templates, under
-[@auricvex](https://github.com/auricvex) :
+Templates live in this organization. Developer tools are still under
+[@auricvex](https://github.com/auricvex) while they migrate:
 
 - [spectro](https://github.com/auricvex/spectro),
   [spectro-js](https://github.com/auricvex/spectro-js),
@@ -38,6 +38,7 @@ Developer tools and templates, under
   [SvelteKit](https://github.com/auricvex-labs/sveltekit-template),
   [TypeScript libraries](https://github.com/auricvex-labs/typescript-library-template),
   [Jetpack Compose](https://github.com/auricvex-labs/android-jetpack-compose-template),
+  [Android libraries](https://github.com/auricvex-labs/android-library-template),
   and [Android + Rust UniFFI](https://github.com/auricvex-labs/android-uniffi-template).
 
 ## How we build
