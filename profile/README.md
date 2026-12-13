@@ -29,8 +29,8 @@ Templates live in this organization. Developer tools are still under
 [@auricvex](https://github.com/auricvex) while they migrate:
 
 - [spectro](https://github.com/auricvex-labs/spectro),
-  [spectro-js](https://github.com/auricvex/spectro-js),
-  [spectro-kotlin](https://github.com/auricvex/spectro-kotlin) — modular
+  [spectro-js](https://github.com/auricvex-labs/spectro-js),
+  [spectro-kotlin](https://github.com/auricvex-labs/spectro-kotlin) — modular
   observability helpers over OTLP for Rust, TypeScript, and Kotlin/Android.
 - Templates for
   [Rust hexagonal services](https://github.com/auricvex-labs/rust-hexagonal-template),
